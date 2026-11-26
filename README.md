@@ -35,6 +35,10 @@ administered over SSH (key-based) and connected to my other devices through Tail
 - **Tools:** Git, Docker / Docker Compose, uv
 - **Operating systems:** Ubuntu Server (homelab), CachyOS (daily driver), Windows with WSL2
 
+## Certifications
+
+- [GitHub Foundations (GH-900)](https://learn.microsoft.com/en-us/users/apathydevil-6843/credentials/8627f08e7529b37a), November 2026
+
 ## Currently learning
 
 - Data structures and algorithms
